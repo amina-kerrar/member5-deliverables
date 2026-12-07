@@ -1,0 +1,16 @@
+[Unit]
+Description=Node.js App Server 2
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/app2
+ExecStart=/usr/bin/node /opt/app2/server.js
+Restart=always
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
+
